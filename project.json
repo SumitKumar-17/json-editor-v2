@@ -1,0 +1,21 @@
+{
+  "project": "JSON Editor",
+  "description": "A terminal-based JSON editor with TUI",
+  "features": [
+    "Navigate JSON structures",
+    "Edit values in place",
+    "Insert new keys",
+    "Delete keys",
+    "Save changes to file",
+    "Syntax highlighting",
+    "Path navigation"
+  ],
+  "dependencies": [
+    "github.com/charmbracelet/bubbletea",
+    "github.com/charmbracelet/lipgloss",
+    "github.com/charmbracelet/bubbles/textinput"
+  ],
+  "build": "go build -o json-editor .",
+  "run": "./json-editor [filename]",
+  "test": "go test -v"
+}
