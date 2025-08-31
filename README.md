@@ -1,6 +1,8 @@
 # JSON Editor
 
 A terminal-based JSON editor built with Go and Bubble Tea.
+![Terminal-based JSON editor demo](./image.png)
+
 
 ## Features
 
